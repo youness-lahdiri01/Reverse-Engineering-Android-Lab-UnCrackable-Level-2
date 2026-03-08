@@ -281,7 +281,14 @@ Résultat :
 Thanks for all the fish
 ```
 
+
+#La chaîne secrète apparaît directement en clair dans le pseudo-code généré par Ghidra. Par conséquent, aucune étape supplémentaire de décodage n’est nécessaire.
+
+
 ---
+
+
+
 <img width="1834" height="993" alt="Screenshot 2026-03-08 174721" src="https://github.com/user-attachments/assets/7bad8149-0f68-4208-93c6-66e54a55343d" />
 
 # Étape 13 — Tester le secret dans l’application
@@ -295,7 +302,7 @@ Thanks for all the fish
 
 ### Observation
 
-L’application accepte la chaîne et valide le challenge.
+La chaîne secrète apparaît directement en clair dans le pseudo-code généré par Ghidra. Par conséquent, aucune étape supplémentaire de décodage n’est nécessaire.
 
 ---
 
